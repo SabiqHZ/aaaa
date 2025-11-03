@@ -10,7 +10,7 @@ import {
   formatDate,
   getDifficultyColor,
   getStarRating,
-} from "../../utils/helpers";
+} from "../../Utils/helpers";
 import {
   ArrowLeft,
   Heart,

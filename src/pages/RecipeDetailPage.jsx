@@ -8,7 +8,7 @@ import {
   formatDate,
   getDifficultyColor,
   getStarRating,
-} from "../utils/helpers";
+} from "../Utils/helpers";
 import { Heart, Clock, Users, ChefHat } from "lucide-react";
 
 export default function RecipeDetailPage({ recipeId, onBack }) {
